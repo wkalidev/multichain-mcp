@@ -1,5 +1,7 @@
 # @wkalidev/multichain-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wkalidev-multichain-mcp-53d6a86c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wkalidev-multichain-mcp-53d6a86c)
+
 [![multichain-mcp MCP server](https://glama.ai/mcp/servers/wkalidev/multichain-mcp/badges/card.svg)](https://glama.ai/mcp/servers/wkalidev/multichain-mcp)
 [![multichain-mcp MCP server](https://glama.ai/mcp/servers/wkalidev/multichain-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wkalidev/multichain-mcp)
 
